@@ -7,7 +7,7 @@ Hi there! 👋 I'm Jesús Rubén Osuna Zazueta — welcome to my GitHub.
 About Me
 --------
 
-I'm a recent graduate in Business Administration with a growing passion for software quality assurance and internal control. Currently, I’m pursuing a Master's degree in Financial Administration and completing a QA Engineer Bootcamp with TripleTen.
+I am a Business Administration graduate with a unique dual focus: Software Quality Assurance and Internal Control. Leveraging my experience as an Internal Auditor and technical training from a QA bootcamp, I bring a risk-aware mindset to software testing. I am currently deepening my strategic skills through an MBA in Finance.
 
 My background combines business analysis, auditing, and process improvement with hands-on experience in designing and executing manual and automated tests for web, mobile, and API-based applications.
 
